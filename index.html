@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>G-Search</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="top">
+    <nav class="links">
+      <a href="#" aria-label="About">About</a>
+      <a href="#" aria-label="Store">Store</a>
+    </nav>
+    <nav class="links right">
+      <a href="#" aria-label="Gmail">Gmail</a>
+      <a href="#" aria-label="Images">Images</a>
+      <button class="apps" aria-label="Apps grid">
+        <span class="dots" aria-hidden="true"></span>
+      </button>
+      <div class="avatar" aria-hidden="true">M</div>
+    </nav>
+  </header>
+
+  <!-- Center content -->
+  <main class="hero">
+    <h1 class="logo" aria-label="Google-like logo">
+      <span class="g">G</span><span class="r">o</span><span class="y">o</span><span class="g2">g</span><span class="b">l</span><span class="r2">e</span>
+    </h1>
+
+    <!-- Working search form -->
+    <form class="search" action="https://www.google.com/search" method="get" target="_blank" role="search">
+      <label class="field">
+        <span class="icon left" aria-hidden="true">
+          <!-- magnifier -->
+          <svg viewBox="0 0 24 24"><path d="M15.5 14h-.8l-.3-.3a6.5 6.5 0 10-.7.7l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0A4.5 4.5 0 1114 9.5 4.5 4.5 0 019.5 14z"/></svg>
+        </span>
+        <input
+          type="text"
+          name="q"
+          autocomplete="off"
+          placeholder="Search Google or type a URL"
+          aria-label="Search"
+          required
+        />
+        <div class="right-icons" aria-hidden="true">
+          <!-- mic -->
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 003-3V6a3 3 0 10-6 0v5a3 3 0 003 3zm5-3a5 5 0 01-10 0H5a7 7 0 0013.9 0H17zM11 19v3h2v-3zM8 22h8v-2H8z"/></svg>
+          </span>
+          <!-- lens -->
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M21 7a4 4 0 00-4-4H7a4 4 0 00-4 4v10a4 4 0 004 4h10a4 4 0 004-4V7zm-2 0v10a2 2 0 01-2 2H7a2 2 0 01-2-2V7a2 2 0 012-2h10a2 2 0 012 2zM7 10h3l2-2 2 8 2-4h1"/></svg>
+          </span>
+        </div>
+      </label>
+
+      <div class="actions">
+        <button type="submit">Google Search</button>
+        <button type="submit" name="btnI" value="I">I'm Feeling Lucky</button>
+      </div>
+    </form>
+  </main>
+
+  <!-- Footer -->
+  <footer class="foot">
+    <div class="country">Pakistan</div>
+    <div class="rows">
+      <div class="links">
+        <a href="#">About</a>
+        <a href="#">Advertising</a>
+        <a href="#">Business</a>
+        <a href="#">How Search works</a>
+      </div>
+      <div class="links right">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Settings</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
